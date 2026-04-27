@@ -50,7 +50,7 @@ describe("ocean reducer", () => {
       ocean.actions.queueTransaction(payload)
     );
 
-    const pop = ocean.reducer(actual, ocean.actions.popTransaction());
+    const pop = ocean.reducer(actual, ocean.actions.popTransaction(undefined));
     expect(pop).toStrictEqual({
       transactions: [
         {
@@ -61,7 +61,10 @@ describe("ocean reducer", () => {
       err: undefined,
       height: 0,
     });
-    const removed = ocean.reducer(pop, ocean.actions.popTransaction());
+    const removed = ocean.reducer(
+      pop,
+      ocean.actions.popTransaction(undefined)
+    );
     expect(removed).toStrictEqual({
       transactions: [],
       err: undefined,

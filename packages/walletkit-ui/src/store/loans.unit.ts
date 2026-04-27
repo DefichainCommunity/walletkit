@@ -239,19 +239,25 @@ describe("loans reducer", () => {
   });
 
   it("should handle fetch vaults", () => {
-    const action = { type: fetchVaults.fulfilled, payload: [vault] };
+    const action = { type: fetchVaults.fulfilled.type, payload: [vault] };
     const actual = loans.reducer(initialState, action);
     expect(actual.vaults).toStrictEqual([vault]);
   });
 
   it("should handle fetch loan tokens", () => {
-    const action = { type: fetchLoanTokens.fulfilled, payload: loanTokens };
+    const action = {
+      type: fetchLoanTokens.fulfilled.type,
+      payload: loanTokens,
+    };
     const actual = loans.reducer(initialState, action);
     expect(actual.loanTokens).toStrictEqual(loanTokens);
   });
 
   it("should handle fetch loan schemes", () => {
-    const action = { type: fetchLoanSchemes.fulfilled, payload: loanSchemes };
+    const action = {
+      type: fetchLoanSchemes.fulfilled.type,
+      payload: loanSchemes,
+    };
     const actual = loans.reducer(initialState, action);
     expect(actual.loanSchemes).toStrictEqual(loanSchemes);
   });
@@ -356,7 +362,7 @@ describe("loans reducer", () => {
       },
     ];
     const action = {
-      type: fetchCollateralTokens.fulfilled,
+      type: fetchCollateralTokens.fulfilled.type,
       payload: collateralTokens,
     };
     const actual = loans.reducer(initialState, action);
