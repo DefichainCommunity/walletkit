@@ -11,7 +11,7 @@ import {
   MnemonicHdNodeProvider,
   MnemonicProviderData,
 } from "@defichain/jellyfish-wallet-mnemonic";
-import { EnvironmentNetwork } from "@waveshq/walletkit-core";
+import { EnvironmentNetwork } from "@mydefichain/walletkit-core";
 import React, {
   createContext,
   PropsWithChildren,

@@ -2,7 +2,7 @@ import {
   PlaygroundApiClient,
   PlaygroundRpcClient,
 } from "@defichain/playground-api-client";
-import { isPlayground, newPlaygroundClient } from "@waveshq/walletkit-core";
+import { isPlayground, newPlaygroundClient } from "@mydefichain/walletkit-core";
 import { createContext, useContext, useMemo } from "react";
 import * as React from "react";
 

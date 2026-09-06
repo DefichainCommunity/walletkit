@@ -14,6 +14,9 @@ importers:
       '@birthdayresearch/sticky-turbo':
         specifier: ^0.3.8
         version: 0.3.8
+      '@mydefichain/walletkit-core':
+        specifier: workspace:*
+        version: link:packages/walletkit-core
       '@waveshq/standard-defichain-jellyfishsdk':
         specifier: ^2.20.0
         version: 2.23.0(@types/tar-fs@2.0.4)
@@ -26,9 +29,6 @@ importers:
       '@waveshq/standard-web-linter':
         specifier: ^2.20.0
         version: 2.23.0(@babel/core@7.29.0)(@typescript-eslint/eslint-plugin@5.62.0(@typescript-eslint/parser@6.21.0(eslint@8.57.1)(typescript@5.8.3))(eslint@8.57.1)(typescript@5.8.3))(@typescript-eslint/parser@6.21.0(eslint@8.57.1)(typescript@5.8.3))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
-      '@waveshq/walletkit-core':
-        specifier: workspace:*
-        version: link:packages/walletkit-core
       typescript:
         specifier: ~5.8.3
         version: 5.8.3
@@ -48,6 +48,9 @@ importers:
       '@birthdayresearch/sticky-jest':
         specifier: ^0.3.8
         version: 0.3.8(@babel/core@7.29.0)(@jest/types@29.6.3)(@types/node@25.6.0)(babel-jest@29.7.0(@babel/core@7.29.0))(typescript@5.8.3)
+      '@mydefichain/walletkit-core':
+        specifier: workspace:*
+        version: link:../walletkit-core
       '@reduxjs/toolkit':
         specifier: ^2.11.2
         version: 2.11.2(react-redux@9.2.0(@types/react@18.2.33)(react@19.2.5)(redux@4.2.1))(react@19.2.5)
@@ -60,9 +63,6 @@ importers:
       '@waveshq/standard-web-linter':
         specifier: ^2.20.0
         version: 2.23.0(@babel/core@7.29.0)(@typescript-eslint/eslint-plugin@5.62.0(@typescript-eslint/parser@6.21.0(eslint@8.57.1)(typescript@5.8.3))(eslint@8.57.1)(typescript@5.8.3))(@typescript-eslint/parser@6.21.0(eslint@8.57.1)(typescript@5.8.3))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
-      '@waveshq/walletkit-core':
-        specifier: workspace:*
-        version: link:../walletkit-core
       bignumber.js:
         specifier: ^9.1.1
         version: 9.3.1

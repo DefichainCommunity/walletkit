@@ -1,4 +1,4 @@
-import { isPlayground } from "@waveshq/walletkit-core";
+import { isPlayground } from "@mydefichain/walletkit-core";
 import React, { PropsWithChildren, useEffect } from "react";
 import { useDispatch, useSelector } from "react-redux";
 

@@ -6,7 +6,7 @@ import {
   createSlice,
   PayloadAction,
 } from "@reduxjs/toolkit";
-import { EnvironmentNetwork } from "@waveshq/walletkit-core";
+import { EnvironmentNetwork } from "@mydefichain/walletkit-core";
 
 export interface LabeledAddress {
   [address: string]: LocalAddress;

@@ -3,7 +3,7 @@
  */
 
 import { render } from "@testing-library/react";
-import { EnvironmentNetwork } from "@waveshq/walletkit-core";
+import { EnvironmentNetwork } from "@mydefichain/walletkit-core";
 import React from "react";
 
 import * as NetworkContext from "./NetworkContext";
