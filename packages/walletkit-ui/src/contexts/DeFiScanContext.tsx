@@ -1,4 +1,4 @@
-import { EnvironmentNetwork } from "@waveshq/walletkit-core";
+import { EnvironmentNetwork } from "@defichaincommunity/walletkit-core";
 import React, { createContext, useContext, useMemo } from "react";
 
 import { useNetworkContext } from "./NetworkContext";

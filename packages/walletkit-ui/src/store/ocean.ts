@@ -1,5 +1,5 @@
 import { CTransactionSegWit } from "@defichain/jellyfish-transaction";
-import { createSelector, createSlice, PayloadAction } from "@reduxjs/toolkit";
+import { createSelector, createSlice, type Slice, PayloadAction } from "@reduxjs/toolkit";
 // TODO(@thedoublejay): see https://github.com/microsoft/TypeScript/issues/47663
 import type {} from "reselect";
 
@@ -36,7 +36,7 @@ const initialState: OceanState = {
   err: undefined,
 };
 
-export const ocean = createSlice({
+export const ocean: Slice<OceanState> = createSlice({
   name: "ocean",
   initialState,
   reducers: {

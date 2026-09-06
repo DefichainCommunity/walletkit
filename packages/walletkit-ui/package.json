@@ -1,6 +1,6 @@
 {
   "private": false,
-  "name": "@waveshq/walletkit-ui",
+  "name": "@defichaincommunity/walletkit-ui",
   "version": "0.0.0",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -9,21 +9,28 @@
   ],
   "dependencies": {
     "@birthdayresearch/sticky-jest": "^0.3.8",
-    "@waveshq/standard-web": "^0.41.1",
-    "@waveshq/standard-web-linter": "^0.41.1",
-    "@waveshq/standard-defichain-jellyfishsdk": "^0.41.1",
-    "@waveshq/walletkit-core": "workspace:*",
+    "@reduxjs/toolkit": "^2.11.2",
+    "@waveshq/standard-defichain-jellyfishsdk": "^2.20.0",
+    "@waveshq/standard-web": "^2.20.0",
+    "@waveshq/standard-web-linter": "^2.20.0",
+    "@defichaincommunity/walletkit-core": "workspace:*",
     "bignumber.js": "^9.1.1",
-    "dayjs": "^1.11.7",
-    "immer": "^9.0.19",
-    "reselect": "^4.1.7",
+    "dayjs": "^1.11.10",
+    "immer": "^10.0.0",
+    "react-redux": "^9.2.0",
     "smart-buffer": "^4.2.0"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0",
+    "react-native": "*"
   },
   "devDependencies": {
     "@testing-library/jest-dom": "^5.16.5",
-    "@testing-library/react": "^13.4.0",
-    "@testing-library/react-hooks": "^8.0.1",
-    "jest-environment-jsdom": "^29.4.1"
+    "@testing-library/react": "^16.0.0",
+    "@types/react-dom": "^19.0.0",
+    "jest-environment-jsdom": "^29.7.0",
+    "react-dom": "^19.0.0",
+    "reselect": "^5.1.1"
   },
   "scripts": {
     "build": "tsc -b ./tsconfig.build.json",

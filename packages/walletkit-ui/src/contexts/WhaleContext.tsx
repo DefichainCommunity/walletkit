@@ -3,7 +3,7 @@ import {
   newOceanOptions,
   newWhaleAPIClient,
   newWhaleRpcClient,
-} from "@waveshq/walletkit-core";
+} from "@defichaincommunity/walletkit-core";
 import React, { createContext, useContext, useMemo } from "react";
 
 import { useNetworkContext } from "./NetworkContext";

@@ -2,8 +2,7 @@
  * @jest-environment jsdom
  */
 
-import { render } from "@testing-library/react";
-import { renderHook } from "@testing-library/react-hooks";
+import { render, renderHook, waitFor } from "@testing-library/react";
 import React from "react";
 
 import {
@@ -24,7 +23,7 @@ describe("useLanguage hook test", () => {
       get: async () => null,
     };
     const desiredLanguage = "fr";
-    const { result, waitForNextUpdate } = renderHook(() =>
+    const { result } = renderHook(() =>
       useLanguage({
         api,
         locale: desiredLanguage,
@@ -32,7 +31,7 @@ describe("useLanguage hook test", () => {
         onChangeLocale,
       })
     );
-    await waitForNextUpdate();
+    await waitFor(() => expect(result.current.isLanguageLoaded).toBe(true));
     expect(result.current.language).toBe(desiredLanguage);
     expect(result.current.isLanguageLoaded).toBe(true);
   });
@@ -43,10 +42,10 @@ describe("useLanguage hook test", () => {
       set: jest.fn(),
       get: async () => desiredLanguage,
     };
-    const { result, waitForNextUpdate } = renderHook(() =>
+    const { result } = renderHook(() =>
       useLanguage({ api, locale: "en", logger, onChangeLocale })
     );
-    await waitForNextUpdate();
+    await waitFor(() => expect(result.current.isLanguageLoaded).toBe(true));
     expect(result.current.language).toBe(desiredLanguage);
     expect(result.current.isLanguageLoaded).toBe(true);
   });
@@ -56,10 +55,10 @@ describe("useLanguage hook test", () => {
       set: jest.fn(),
       get: async () => null,
     };
-    const { result, waitForNextUpdate } = renderHook(() =>
+    const { result } = renderHook(() =>
       useLanguage({ api, logger, onChangeLocale })
     );
-    await waitForNextUpdate();
+    await waitFor(() => expect(result.current.isLanguageLoaded).toBe(true));
     expect(result.current.language).toBe("en");
     expect(result.current.isLanguageLoaded).toBe(true);
   });

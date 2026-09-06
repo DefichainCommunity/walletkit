@@ -2,8 +2,7 @@
  * @jest-environment jsdom
  */
 
-import { render } from "@testing-library/react";
-import { renderHook } from "@testing-library/react-hooks";
+import { render, renderHook, waitFor } from "@testing-library/react";
 import React from "react";
 
 import { ThemeProvider, useTheme, useThemeContext } from "./ThemeProvider";
@@ -19,14 +18,14 @@ describe("useTheme hook test", () => {
       set: jest.fn(),
       get: async () => null,
     };
-    const { result, waitForNextUpdate } = renderHook(() =>
+    const { result } = renderHook(() =>
       useTheme({
         api,
         colorScheme: desiredTheme,
         logger,
       })
     );
-    await waitForNextUpdate();
+    await waitFor(() => expect(result.current.isThemeLoaded).toBe(true));
     expect(result.current.theme).toBe(desiredTheme);
     expect(result.current.isThemeLoaded).toBe(true);
   });
@@ -37,10 +36,10 @@ describe("useTheme hook test", () => {
       set: jest.fn(),
       get: async () => desiredTheme,
     };
-    const { result, waitForNextUpdate } = renderHook(() =>
+    const { result } = renderHook(() =>
       useTheme({ api, colorScheme: "light", logger })
     );
-    await waitForNextUpdate();
+    await waitFor(() => expect(result.current.isThemeLoaded).toBe(true));
     expect(result.current.theme).toBe(desiredTheme);
     expect(result.current.isThemeLoaded).toBe(true);
   });
@@ -50,10 +49,10 @@ describe("useTheme hook test", () => {
       set: jest.fn(),
       get: async () => null,
     };
-    const { result, waitForNextUpdate } = renderHook(() =>
+    const { result } = renderHook(() =>
       useTheme({ api, logger })
     );
-    await waitForNextUpdate();
+    await waitFor(() => expect(result.current.isThemeLoaded).toBe(true));
     expect(result.current.theme).toBe("light");
     expect(result.current.isThemeLoaded).toBe(true);
   });
