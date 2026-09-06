@@ -12,7 +12,7 @@ import {
   createSlice,
   PayloadAction,
 } from "@reduxjs/toolkit";
-import { getPaginatedResponse } from "@mydefichain/walletkit-core";
+import { getPaginatedResponse } from "@defichaincommunity/walletkit-core";
 import BigNumber from "bignumber.js";
 
 interface AssociatedToken {

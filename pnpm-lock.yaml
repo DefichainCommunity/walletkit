@@ -14,7 +14,7 @@ importers:
       '@birthdayresearch/sticky-turbo':
         specifier: ^0.3.8
         version: 0.3.8
-      '@mydefichain/walletkit-core':
+      '@defichaincommunity/walletkit-core':
         specifier: workspace:*
         version: link:packages/walletkit-core
       '@waveshq/standard-defichain-jellyfishsdk':
@@ -48,7 +48,7 @@ importers:
       '@birthdayresearch/sticky-jest':
         specifier: ^0.3.8
         version: 0.3.8(@babel/core@7.29.0)(@jest/types@29.6.3)(@types/node@25.6.0)(babel-jest@29.7.0(@babel/core@7.29.0))(typescript@5.8.3)
-      '@mydefichain/walletkit-core':
+      '@defichaincommunity/walletkit-core':
         specifier: workspace:*
         version: link:../walletkit-core
       '@reduxjs/toolkit':

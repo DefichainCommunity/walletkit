@@ -1,5 +1,5 @@
-[![npm](https://img.shields.io/npm/v/@mydefichain/walletkit-core)](https://www.npmjs.com/package/@mydefichain/walletkit-core/v/latest)
+[![npm](https://img.shields.io/npm/v/@defichaincommunity/walletkit-core)](https://www.npmjs.com/package/@defichaincommunity/walletkit-core/v/latest)
 
-# @mydefichain/walletkit-core
+# @defichaincommunity/walletkit-core
 
 Contains all core logic for wallet apps

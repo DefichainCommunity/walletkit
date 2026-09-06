@@ -1,7 +1,7 @@
 import {
   EnvironmentNetwork,
   getDefaultDefiChainURL,
-} from "@mydefichain/walletkit-core";
+} from "@defichaincommunity/walletkit-core";
 import React, {
   createContext,
   PropsWithChildren,

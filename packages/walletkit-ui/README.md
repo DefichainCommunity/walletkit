@@ -1,5 +1,5 @@
-[![npm](https://img.shields.io/npm/v/@mydefichain/walletkit-ui)](https://www.npmjs.com/package/@mydefichain/walletkit-ui/v/latest)
+[![npm](https://img.shields.io/npm/v/@defichaincommunity/walletkit-ui)](https://www.npmjs.com/package/@defichaincommunity/walletkit-ui/v/latest)
 
-# @mydefichain/walletkit-ui
+# @defichaincommunity/walletkit-ui
 
 React components for building wallet

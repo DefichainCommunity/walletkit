@@ -3,7 +3,7 @@ import {
   AnnouncementData,
   DeFiChainStatus,
   FeatureFlag,
-} from "@mydefichain/walletkit-core";
+} from "@defichaincommunity/walletkit-core";
 
 export const statusWebsiteSlice = createApi({
   reducerPath: "websiteStatus",

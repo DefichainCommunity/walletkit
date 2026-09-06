@@ -1,18 +1,18 @@
 [![CI](https://github.com/WavesHQ/walletkit/actions/workflows/ci.yml/badge.svg)](https://github.com/WavesHQ/walletkit/actions/workflows/ci.yml)
 
-# @mydefichain/walletkit
+# @defichaincommunity/walletkit
 
 Collection of components to be used for developing Wallet applications for DeFiChain.
 
 ## Packages
 
-`@mydefichain/walletkit` follows a monorepo methodology, all maintained packages are in the same repo and published with the
+`@defichaincommunity/walletkit` follows a monorepo methodology, all maintained packages are in the same repo and published with the
 same version tag.
 
-| Package                     | Type             | Description                                                          |
-| --------------------------- | ---------------- | -------------------------------------------------------------------- |
-| @mydefichain/walletkit-core | Core Functions   | Contains common core functionalities when building DeFiChain Wallet. |
-| @mydefichain/walletkit-ui   | React Components | React components for building DeFiChain Wallet.                      |
+| Package                            | Type             | Description                                                          |
+| ---------------------------------- | ---------------- | -------------------------------------------------------------------- |
+| @defichaincommunity/walletkit-core | Core Functions   | Contains common core functionalities when building DeFiChain Wallet. |
+| @defichaincommunity/walletkit-ui   | React Components | React components for building DeFiChain Wallet.                      |
 
 ## License & Disclaimer
 

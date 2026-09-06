@@ -1,5 +1,5 @@
 {
-  "name": "@mydefichain/walletkit",
+  "name": "@defichaincommunity/walletkit",
   "description": "Collection of components to be used for developing Wallet applications for DeFiChain.",
   "version": "0.0.0",
   "private": true,
@@ -20,7 +20,7 @@
     "@waveshq/standard-prettier": "^0.41.1",
     "@waveshq/standard-web": "^2.20.0",
     "@waveshq/standard-web-linter": "^2.20.0",
-    "@mydefichain/walletkit-core": "workspace:*",
+    "@defichaincommunity/walletkit-core": "workspace:*",
     "typescript": "~5.8.3"
   },
   "eslintConfig": {

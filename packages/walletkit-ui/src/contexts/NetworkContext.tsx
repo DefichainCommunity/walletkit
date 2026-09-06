@@ -2,7 +2,7 @@ import { NetworkName } from "@defichain/jellyfish-network";
 import {
   EnvironmentNetwork,
   getJellyfishNetwork,
-} from "@mydefichain/walletkit-core";
+} from "@defichaincommunity/walletkit-core";
 import React, {
   createContext,
   PropsWithChildren,
